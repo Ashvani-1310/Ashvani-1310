@@ -2,7 +2,7 @@
 <div align="center"><!-- Replace the name below if you prefer a different display name --> <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B18,40:172554,75:1D4ED8,100:0891B2&section=header&text=Ashvani&fontSize=54&fontColor=FFFFFF&fontAlignY=38&animation=twinkling" width="100%" alt="Dark blue animated profile header"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2400&pause=850&color=67E8F9&center=true&vCenter=true&width=900&height=60&lines=Computer+Engineering+Student;Aspiring+Software+Engineer;Full+Stack+Developer+%7C+DevOps+Enthusiast;Java+%7C+Python+%7C+JavaScript;Build.+Automate.+Learn.+Improve." alt="Animated developer introduction"/><p> <img src="https://img.shields.io/badge/ASPIRING-SOFTWARE%20ENGINEER-60A5FA?style=for-the-badge&labelColor=0B1020" alt="Aspiring Software Engineer"/> <img src="https://img.shields.io/badge/COMPUTER-ENGINEERING-22D3EE?style=for-the-badge&labelColor=0B1020" alt="Computer Engineering"/> <img src="https://img.shields.io/badge/INTEREST-DEVOPS%20%26%20CLOUD-A78BFA?style=for-the-badge&labelColor=0B1020" alt="DevOps and Cloud"/> </p><p> <a href="https://github.com/Ashvani-1310"> <img src="https://img.shields.io/github/followers/Ashvani-1310?label=Follow&style=social" alt="GitHub followers"/> </a> <img src="https://komarev.com/ghpvc/?username=Ashvani-1310&style=flat-square&color=0E7490&label=PROFILE+VIEWS" alt="Profile views"/> </p></div>
 _____________________________________________________________________________________________________________________
 <div align="center">
-✨ ABOUT ME
+✨ ABOUT ME ✨
   
 <sub> • Curious mind   • Practical builder   • Continuous learner</sub>
 </div><table> <tr> <td width="58%" valign="top">
@@ -160,6 +160,7 @@ Key features
 •	Performance tracking and learning analytics
 •	Personalized question selection and recommendations
 •	Student and admin dashboards
+
 Tech: React.js, Tailwind CSS, Node.js, Express.js, MySQL
 </td> <td width="50%" valign="top">
   
@@ -171,6 +172,7 @@ Key features
 •	Candidate registration and application
 •	Online assessment and score tracking
 •	Candidate result management
+
 Tech: Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, Bootstrap
 </td> </tr> <tr> <td width="50%" valign="top">
   
@@ -190,7 +192,8 @@ Key features
 •	Booking-oriented user workflow
 •	Structured form-based interaction
 •	Frontend and backend integration
-Tech: Add the exact technologies used in your repository.
+  
+Tech: React.js, Tailwind CSS, Flask, MySQL, Python
 </td> </tr> </table><div align="center"><a href="https://github.com/Ashvani-13?tab=repositories"> <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/> </a></div>
 _____________________________________________________________________________________________________________________
 
