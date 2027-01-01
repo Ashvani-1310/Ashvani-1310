@@ -152,19 +152,19 @@ ________________________________________________________________________________
 <sub>A selection of academic and practice projects</sub>
 </div><table> <tr> <td width="50%" valign="top">
   
-🧠 AI-Driven Adaptive Aptitude Testing Framework
-A web-based learning platform designed to personalize aptitude practice based on student performance.
-Key features
-•	One-time General Test followed by Adaptive Tests
-•	Quantitative Aptitude, Verbal Ability and Logical Reasoning
-•	Performance tracking and learning analytics
-•	Personalized question selection and recommendations
-•	Student and admin dashboards
+🧠<b> AI-Driven Adaptive Aptitude Testing Framework</b>
+A web-based learning platform designed to personalize aptitude practice based on student performance.<br/>
+Key features<br/>
+•	One-time General Test followed by Adaptive Tests<br/>
+•	Quantitative Aptitude, Verbal Ability and Logical Reasoning<br/>
+•	Performance tracking and learning analytics<br/>
+•	Personalized question selection and recommendations<br/>
+•	Student and admin dashboards<br/>
 
 Tech: React.js, Tailwind CSS, Node.js, Express.js, MySQL
 </td> <td width="50%" valign="top">
   
-📝 Candidate Assessment Tool
+📝<b> Candidate Assessment Tool</b>
 A web application for managing job postings and evaluating candidates through an online assessment workflow.
 Key features
 •	Admin and HR user roles
@@ -176,7 +176,7 @@ Key features
 Tech: Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, Bootstrap
 </td> </tr> <tr> <td width="50%" valign="top">
   
-🏦 Basic Banking Application
+🏦 <b>Basic Banking Application</b>
 A Java-based application demonstrating basic banking operations and database connectivity.
 Key features
 •	Deposit and withdrawal operations
@@ -186,7 +186,7 @@ Key features
   
 Tech: Java, JSP, Servlets, JDBC, MySQL
 </td> <td width="50%" valign="top">
-🚗 Vehicle CNG Booking Application
+🚗 <b>Vehicle CNG Booking Application</b>
 A web application concept focused on simplifying the vehicle CNG booking process.
 Key features
 •	Booking-oriented user workflow
