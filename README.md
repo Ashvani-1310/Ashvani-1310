@@ -164,34 +164,34 @@ Key features<br/>
 Tech: React.js, Tailwind CSS, Node.js, Express.js, MySQL
 </td> <td width="50%" valign="top">
   
-📝<b> Candidate Assessment Tool</b>
-A web application for managing job postings and evaluating candidates through an online assessment workflow.
-Key features
-•	Admin and HR user roles
-•	Job posting management
-•	Candidate registration and application
-•	Online assessment and score tracking
-•	Candidate result management
+📝<b> Candidate Assessment Tool</b><br/>
+A web application for managing job postings and evaluating candidates through an online assessment workflow.<br/>
+Key features<br/>
+•	Admin and HR user roles<br/>
+•	Job posting management<br/>
+•	Candidate registration and application<br/>
+•	Online assessment and score tracking<br/>
+•	Candidate result management<br/>
 
-Tech: Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, Bootstrap
+Tech: Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, Bootstrap<br/>
 </td> </tr> <tr> <td width="50%" valign="top">
   
-🏦 <b>Basic Banking Application</b>
-A Java-based application demonstrating basic banking operations and database connectivity.
-Key features
-•	Deposit and withdrawal operations
-•	User interaction through web pages
-•	Database connectivity using JDBC
-•	MySQL data storage
+🏦 <b>Basic Banking Application</b><br/>
+A Java-based application demonstrating basic banking operations and database connectivity.<br/>
+Key features<br/>
+•	Deposit and withdrawal operations<br/>
+•	User interaction through web pages<br/>
+•	Database connectivity using JDBC<br/>
+•	MySQL data storage<br/>
   
-Tech: Java, JSP, Servlets, JDBC, MySQL
+Tech: Java, JSP, Servlets, JDBC, MySQL<br/>
 </td> <td width="50%" valign="top">
-🚗 <b>Vehicle CNG Booking Application</b>
-A web application concept focused on simplifying the vehicle CNG booking process.
-Key features
-•	Booking-oriented user workflow
-•	Structured form-based interaction
-•	Frontend and backend integration
+🚗 <b>Vehicle CNG Booking Application</b><br/>
+A web application concept focused on simplifying the vehicle CNG booking process.<br/>
+Key features<br/>
+•	Booking-oriented user workflow<br/>
+•	Structured form-based interaction<br/>
+•	Frontend and backend integration<br/>
   
 Tech: React.js, Tailwind CSS, Flask, MySQL, Python
 </td> </tr> </table><div align="center"><a href="https://github.com/Ashvani-13?tab=repositories"> <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/> </a></div>
