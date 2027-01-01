@@ -152,7 +152,7 @@ ________________________________________________________________________________
 <sub>A selection of academic and practice projects</sub>
 </div><table> <tr> <td width="50%" valign="top">
   
-🧠<b> AI-Driven Adaptive Aptitude Testing Framework</b>
+🧠<b> AI-Driven Adaptive Aptitude Testing Framework</b><br/>
 A web-based learning platform designed to personalize aptitude practice based on student performance.<br/>
 Key features<br/>
 •	One-time General Test followed by Adaptive Tests<br/>
@@ -161,7 +161,7 @@ Key features<br/>
 •	Personalized question selection and recommendations<br/>
 •	Student and admin dashboards<br/>
 
-Tech: React.js, Tailwind CSS, Node.js, Express.js, MySQL
+Tech: React.js, Tailwind CSS, Node.js, Express.js, MySQL<br/>
 </td> <td width="50%" valign="top">
   
 📝<b> Candidate Assessment Tool</b><br/>
@@ -193,7 +193,7 @@ Key features<br/>
 •	Structured form-based interaction<br/>
 •	Frontend and backend integration<br/>
   
-Tech: React.js, Tailwind CSS, Flask, MySQL, Python
+Tech: React.js, Tailwind CSS, Flask, MySQL, Python<br/>
 </td> </tr> </table><div align="center"><a href="https://github.com/Ashvani-13?tab=repositories"> <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/> </a></div>
 _____________________________________________________________________________________________________________________
 
